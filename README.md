@@ -1,3 +1,5 @@
+![Dina — Full-stack Developer](assets/banner.svg)
+
 <div align="center">
 
 # Hi, I'm Dina 👋
