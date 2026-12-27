@@ -1,16 +1,36 @@
-## Hi there 👋
+<div align="center">
+Hi, I'm Dina 👋
+Full-stack developer building business software that teams actually use
+!Java
+!Spring Boot
+!React
+!TypeScript
+!PostgreSQL
+!Docker
+</div>
+About me
+💼 Building CRM and education-management systems for real business workflows
+🛠️ Backend with Java + Spring Boot, frontend with React + TypeScript
+🗄️ PostgreSQL with Flyway migrations, shipped with Docker and nginx
+🔐 I care about security, role-based access, tests and CI — not just features
+📊 Reporting, dashboards and data quality are my favorite problems
+What I work on
+Sales CRM: customers, calls, proformas, invoices, support contracts
+Education management: courses, enrollments, sessions, certificates
+Management reporting: KPIs, drill-down, exports, work queues
+Integrations between business systems
+Tech stack
+Area
+Tools
+Backend
+Java, Spring Boot, Spring Security, JWT, WebSocket
+Frontend
+React, TypeScript, Tailwind CSS, Recharts
+Database
+PostgreSQL, Flyway
+DevOps
+Docker, Docker Compose, nginx, GitHub Actions
 
-<!--
-**dina8621/dina8621** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+Building practical software, one verified release at a time.
+</div>
